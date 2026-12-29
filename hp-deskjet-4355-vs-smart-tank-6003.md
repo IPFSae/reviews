@@ -12,8 +12,8 @@
 
 | 型号与评测 | 黑白首页时间 | 黑白文档速度 | 彩色文档速度 |
 | --- | ---: | ---: | ---: |
-| [HP DeskJet 4355](https://joyingbox.com/product/printer.hp.deskjet-4355.html) | 14.1 s | 8 页/分钟 | 3 页/分钟 |
-| [HP Smart Tank 6003](https://joyingbox.com/product/printer.hp.smart-tank-6003.html) | 24.9 s | 10 页/分钟 | 5 页/分钟 |
+| [HP DeskJet 4355](https://joyingbox.com/product/printer.hp.deskjet-4355.html) · [单品问答](review-printer-hp-deskjet-4355.md) | 14.1 s | 8 页/分钟 | 3 页/分钟 |
+| [HP Smart Tank 6003](https://joyingbox.com/product/printer.hp.smart-tank-6003.html) · [单品问答](review-printer-hp-smart-tank-6003.md) | 24.9 s | 10 页/分钟 | 5 页/分钟 |
 
 ## 经常打彩色作业，差距有多明显？
 

@@ -12,7 +12,7 @@
 
 | 型号与评测 | 托盘总面积 | 最大功率 | 升到 400°F |
 | --- | ---: | ---: | ---: |
-| [Cuisinart ClearView 4-quart AFC-4](https://joyingbox.com/product/air-fryer.cuisinart.clearview-4-quart-afc-4.html) | 340.6 cm² | 1,480 W | 2 分 54 秒 |
+| [Cuisinart ClearView 4-quart AFC-4](https://joyingbox.com/product/air-fryer.cuisinart.clearview-4-quart-afc-4.html) · [单品问答](review-air-fryer-cuisinart-clearview-4-quart-afc-4.md) | 340.6 cm² | 1,480 W | 2 分 54 秒 |
 
 ## 鸡翅和薯条的表现有差距吗？
 

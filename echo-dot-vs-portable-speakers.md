@@ -14,16 +14,16 @@ Marshall Stockwell III 重约 1.3 kg，续航测得 20.7 小时。如果从停�
 
 | 型号与评测 | 最大音量声压级 | 电池续航 | 重量 |
 | --- | ---: | ---: | ---: |
-| [Amazon Echo Dot (6th Gen)](https://joyingbox.com/product/speaker.amazon.echo-dot-6th-gen.html) | 82.8 dB SPL | — | 0.3 kg |
-| [JBL PartyBox 720](https://joyingbox.com/product/speaker.jbl.partybox-720-bluetooth.html) | 114.0 dB SPL | 13.9 小时 | 30.4 kg |
-| [Marshall Stockwell III](https://joyingbox.com/product/speaker.marshall.stockwell-iii.html) | 94.5 dB SPL | 20.7 小时 | 1.3 kg |
+| [Amazon Echo Dot (6th Gen)](https://joyingbox.com/product/speaker.amazon.echo-dot-6th-gen.html) · [单品问答](review-speaker-amazon-echo-dot-6th-gen.md) | 82.8 dB SPL | — | 0.3 kg |
+| [JBL PartyBox 720](https://joyingbox.com/product/speaker.jbl.partybox-720-bluetooth.html) · [单品问答](review-speaker-jbl-partybox-720-bluetooth.md) | 114.0 dB SPL | 13.9 小时 | 30.4 kg |
+| [Marshall Stockwell III](https://joyingbox.com/product/speaker.marshall.stockwell-iii.html) · [单品问答](review-speaker-marshall-stockwell-iii.md) | 94.5 dB SPL | 20.7 小时 | 1.3 kg |
 
 
 ### 测试版本 v0.8
 
 | 型号与评测 | 最大音量声压级 | 电池续航 | 重量 |
 | --- | ---: | ---: | ---: |
-| [Amazon Echo Dot Gen 4](https://joyingbox.com/product/speaker.amazon.echo-dot-gen-4.html) | 78.4 dB SPL | — | 0.3 kg |
+| [Amazon Echo Dot Gen 4](https://joyingbox.com/product/speaker.amazon.echo-dot-gen-4.html) · [单品问答](review-speaker-amazon-echo-dot-gen-4.md) | 78.4 dB SPL | — | 0.3 kg |
 
 ## 想在户外放得更响，差距有多大？
 

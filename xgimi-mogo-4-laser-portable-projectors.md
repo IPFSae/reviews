@@ -12,10 +12,10 @@
 
 | 型号与评测 | 白光输出 | 电池续航 | 重量 |
 | --- | ---: | ---: | ---: |
-| [Hisense C3 Pro](https://joyingbox.com/product/projector.hisense.c3-pro.html) | 850 lm | — | 7.3 kg |
-| [XGIMI Horizon S Max](https://joyingbox.com/product/projector.xgimi.horizon-s-max.html) | 1,524 lm | — | 6.1 kg |
-| [XGIMI MoGo 4](https://joyingbox.com/product/projector.xgimi.mogo-4.html) | 249 lm | 103 分钟 | 1.5 kg |
-| [XGIMI MoGo 4 Laser](https://joyingbox.com/product/projector.xgimi.mogo-4-laser-projector.html) | 278 lm | 113 分钟 | 1.5 kg |
+| [Hisense C3 Pro](https://joyingbox.com/product/projector.hisense.c3-pro.html) · [单品问答](review-projector-hisense-c3-pro.md) | 850 lm | — | 7.3 kg |
+| [XGIMI Horizon S Max](https://joyingbox.com/product/projector.xgimi.horizon-s-max.html) · [单品问答](review-projector-xgimi-horizon-s-max.md) | 1,524 lm | — | 6.1 kg |
+| [XGIMI MoGo 4](https://joyingbox.com/product/projector.xgimi.mogo-4.html) · [单品问答](review-projector-xgimi-mogo-4.md) | 249 lm | 103 分钟 | 1.5 kg |
+| [XGIMI MoGo 4 Laser](https://joyingbox.com/product/projector.xgimi.mogo-4-laser-projector.html) · [单品问答](review-projector-xgimi-mogo-4-laser-projector.md) | 278 lm | 113 分钟 | 1.5 kg |
 
 ## 同一台机器，画面从 80 英寸拉到 100 英寸会怎样？
 

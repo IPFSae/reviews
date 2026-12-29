@@ -12,9 +12,9 @@
 
 | 型号与评测 | 重量 | 连拍张数（见下文） | 清空时间 |
 | --- | ---: | ---: | ---: |
-| [Canon EOS R6 Mark III](https://joyingbox.com/product/camera.canon.eos-r6-mark-iii.html) | 0.70 kg | 超过 400 张（机械快门实拍） | 0 秒 |
-| [Fujifilm X-E5](https://joyingbox.com/product/camera.fujifilm.x-e5.html) | 0.45 kg | 23 张 | 8 秒 |
-| [Sony ZV-E10 II](https://joyingbox.com/product/camera.sony.zv-e10-ii.html) | 0.37 kg | 35 张 | 3 秒 |
+| [Canon EOS R6 Mark III](https://joyingbox.com/product/camera.canon.eos-r6-mark-iii.html) · [单品问答](review-camera-canon-eos-r6-mark-iii.md) | 0.70 kg | 超过 400 张（机械快门实拍） | 0 秒 |
+| [Fujifilm X-E5](https://joyingbox.com/product/camera.fujifilm.x-e5.html) · [单品问答](review-camera-fujifilm-x-e5.md) | 0.45 kg | 23 张 | 8 秒 |
+| [Sony ZV-E10 II](https://joyingbox.com/product/camera.sony.zv-e10-ii.html) · [单品问答](review-camera-sony-zv-e10-ii.md) | 0.37 kg | 35 张 | 3 秒 |
 
 ## 佳能 EOS R6 Mark III 那一行的 10,000 张是硬上限吗？
 

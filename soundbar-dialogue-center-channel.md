@@ -12,16 +12,16 @@
 
 | 型号与评测 | 声道配置 | 中置最大声压级 | 立体声最大声压级 |
 | --- | ---: | ---: | ---: |
-| [Bose TV Speaker](https://joyingbox.com/product/soundbar.bose.tv-speaker.html) | 3.0 | 92.2 dB SPL | 94.8 dB SPL |
-| [JBL Bar 1000MK2](https://joyingbox.com/product/soundbar.jbl.bar-1000mk2.html) | 7.1.4 | 101.6 dB SPL | 106.6 dB SPL |
-| [KEF XIO](https://joyingbox.com/product/soundbar.kef.xio.html) | 5.1.2 | 94.3 dB SPL | 95.7 dB SPL |
-| [LG Immersive Quad Suite 7 Pro](https://joyingbox.com/product/soundbar.lg.immersive-quad-suite-7-pro.html) | 9.1.6 | 101.2 dB SPL | 100.7 dB SPL |
-| [Samsung HW-Q900H](https://joyingbox.com/product/soundbar.samsung.hw-q900h.html) | 7.1.2 | 99.8 dB SPL | 103.6 dB SPL |
-| [Samsung HW-Q990F](https://joyingbox.com/product/soundbar.samsung.hw-q990f.html) | 11.1.4 | 99.3 dB SPL | 102.7 dB SPL |
-| [Sonos Arc Ultra](https://joyingbox.com/product/soundbar.sonos.arc-ultra.html) | 5.1.2 | 100.4 dB SPL | 101.8 dB SPL |
-| [Sonos Ultimate Immersive Set with Arc Ultra](https://joyingbox.com/product/soundbar.sonos.ultimate-immersive-set-with-arc-ultra.html) | 7.2.4 | 101.2 dB SPL | 104.0 dB SPL |
-| [Sony BRAVIA Theater Trio with Sub 9 + Rear 9](https://joyingbox.com/product/soundbar.sony.bravia-theater-trio-with-sub-9-rear-9.html) | 5.1.4 | 98.2 dB SPL | 100.8 dB SPL |
-| [Ultimea Skywave X100 Dual](https://joyingbox.com/product/soundbar.ultimea.skywave-x100-dual.html) | 9.2.6 | 105.4 dB SPL | 108.5 dB SPL |
+| [Bose TV Speaker](https://joyingbox.com/product/soundbar.bose.tv-speaker.html) · [单品问答](review-soundbar-bose-tv-speaker.md) | 3.0 | 92.2 dB SPL | 94.8 dB SPL |
+| [JBL Bar 1000MK2](https://joyingbox.com/product/soundbar.jbl.bar-1000mk2.html) · [单品问答](review-soundbar-jbl-bar-1000mk2.md) | 7.1.4 | 101.6 dB SPL | 106.6 dB SPL |
+| [KEF XIO](https://joyingbox.com/product/soundbar.kef.xio.html) · [单品问答](review-soundbar-kef-xio.md) | 5.1.2 | 94.3 dB SPL | 95.7 dB SPL |
+| [LG Immersive Quad Suite 7 Pro](https://joyingbox.com/product/soundbar.lg.immersive-quad-suite-7-pro.html) · [单品问答](review-soundbar-lg-immersive-quad-suite-7-pro.md) | 9.1.6 | 101.2 dB SPL | 100.7 dB SPL |
+| [Samsung HW-Q900H](https://joyingbox.com/product/soundbar.samsung.hw-q900h.html) · [单品问答](review-soundbar-samsung-hw-q900h.md) | 7.1.2 | 99.8 dB SPL | 103.6 dB SPL |
+| [Samsung HW-Q990F](https://joyingbox.com/product/soundbar.samsung.hw-q990f.html) · [单品问答](review-soundbar-samsung-hw-q990f.md) | 11.1.4 | 99.3 dB SPL | 102.7 dB SPL |
+| [Sonos Arc Ultra](https://joyingbox.com/product/soundbar.sonos.arc-ultra.html) · [单品问答](review-soundbar-sonos-arc-ultra.md) | 5.1.2 | 100.4 dB SPL | 101.8 dB SPL |
+| [Sonos Ultimate Immersive Set with Arc Ultra](https://joyingbox.com/product/soundbar.sonos.ultimate-immersive-set-with-arc-ultra.html) · [单品问答](review-soundbar-sonos-ultimate-immersive-set-with-arc-ultra.md) | 7.2.4 | 101.2 dB SPL | 104.0 dB SPL |
+| [Sony BRAVIA Theater Trio with Sub 9 + Rear 9](https://joyingbox.com/product/soundbar.sony.bravia-theater-trio-with-sub-9-rear-9.html) · [单品问答](review-soundbar-sony-bravia-theater-trio-with-sub-9-rear-9.md) | 5.1.4 | 98.2 dB SPL | 100.8 dB SPL |
+| [Ultimea Skywave X100 Dual](https://joyingbox.com/product/soundbar.ultimea.skywave-x100-dual.html) · [单品问答](review-soundbar-ultimea-skywave-x100-dual.md) | 9.2.6 | 105.4 dB SPL | 108.5 dB SPL |
 
 ## 为什么不按中置最大音量排名？
 

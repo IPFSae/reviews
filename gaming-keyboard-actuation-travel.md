@@ -12,9 +12,9 @@
 
 | 型号与评测 | 触发压力 | 预行程 | 总行程 |
 | --- | ---: | ---: | ---: |
-| [Keychron K5 （K1, K3, etc.） Ultra 8K](https://joyingbox.com/product/keyboard.keychron.k5-k1-k3-etc-ultra-8k.html) | 38 gf | 1.1 mm | 3.0 mm |
-| [Logitech G PRO X2 RAPID](https://joyingbox.com/product/keyboard.logitech.g-pro-x2-rapid.html) | 39 gf | 1.7 mm | 3.9 mm |
-| [Razer Huntsman V3 Pro Low-profile Tenkeyless 8KHz](https://joyingbox.com/product/keyboard.razer.huntsman-v3-pro-low-profile-8khz.html) | 37 gf | 1.2 mm | 2.8 mm |
+| [Keychron K5 （K1, K3, etc.） Ultra 8K](https://joyingbox.com/product/keyboard.keychron.k5-k1-k3-etc-ultra-8k.html) · [单品问答](review-keyboard-keychron-k5-k1-k3-etc-ultra-8k.md) | 38 gf | 1.1 mm | 3.0 mm |
+| [Logitech G PRO X2 RAPID](https://joyingbox.com/product/keyboard.logitech.g-pro-x2-rapid.html) · [单品问答](review-keyboard-logitech-g-pro-x2-rapid.md) | 39 gf | 1.7 mm | 3.9 mm |
+| [Razer Huntsman V3 Pro Low-profile Tenkeyless 8KHz](https://joyingbox.com/product/keyboard.razer.huntsman-v3-pro-low-profile-8khz.html) · [单品问答](review-keyboard-razer-huntsman-v3-pro-low-profile-8khz.md) | 37 gf | 1.2 mm | 2.8 mm |
 
 ## 习惯打字敲到底，哪把行程更长？
 

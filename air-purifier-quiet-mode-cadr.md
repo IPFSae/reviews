@@ -12,21 +12,21 @@ Coway 在常规颗粒物测试中高于戴森 BP04，后者为 353 m³/h。换�
 
 | 型号与评测 | 颗粒物 CADR | 低噪音 CADR | 最高风速噪音 |
 | --- | ---: | ---: | ---: |
-| [AllerAir AirMedic Pro 6 HD](https://joyingbox.com/product/air-purifier.allerair.airmedic-pro-6-hd.html) | 207 m³/h | 76 m³/h | 68.3 dBA |
-| [Austin Air HealthMate Junior](https://joyingbox.com/product/air-purifier.austin-air.healthmate-junior.html) | 67 m³/h | 25 m³/h | 52.2 dBA |
-| [Blueair Blue Signature Large](https://joyingbox.com/product/air-purifier.blueair.blue-signature-large.html) | 729 m³/h | 361 m³/h | 54.9 dBA |
-| [Coway Airmega 400](https://joyingbox.com/product/air-purifier.coway.airmega-400.html) | 625 m³/h | 198 m³/h | 55.5 dBA |
-| [Dreo Air Purifier 338S](https://joyingbox.com/product/air-purifier.dreo.air-purifier-338s.html) | 196 m³/h | 106 m³/h | 56.0 dBA |
-| [Dyson HEPA Big+Quiet Formaldehyde BP06](https://joyingbox.com/product/air-purifier.dyson.hepa-big-plus-quiet-formaldehyde-bp06.html) | 344 m³/h | 194 m³/h | 48.7 dBA |
-| [Dyson Purifier Big+Quiet Formaldehyde BP04](https://joyingbox.com/product/air-purifier.dyson.purifier-big-plus-quiet-formaldehyde-bp04-bp03.html) | 353 m³/h | 333 m³/h | 45.8 dBA |
-| [Levoit Core 300](https://joyingbox.com/product/air-purifier.levoit.core-300.html) | 252 m³/h | 142 m³/h | 55.0 dBA |
-| [Levoit Core 600S](https://joyingbox.com/product/air-purifier.levoit.core-600s.html) | 704 m³/h | 275 m³/h | 61.2 dBA |
-| [Levoit Vital 200S](https://joyingbox.com/product/air-purifier.levoit.vital-200s.html) | 367 m³/h | 147 m³/h | 54.0 dBA |
-| [Mila Air 3](https://joyingbox.com/product/air-purifier.mila.air-3.html) | 282 m³/h | 135 m³/h | 60.5 dBA |
-| [Rabbit Air A3](https://joyingbox.com/product/air-purifier.rabbit-air.a3.html) | 450 m³/h | 205 m³/h | 58.9 dBA |
-| [Shark BreatheClear Compact Pro HP062](https://joyingbox.com/product/air-purifier.shark.breatheclear-compact-pro-hp062.html) | 62 m³/h | 34 m³/h | 53.5 dBA |
-| [Winix 5530](https://joyingbox.com/product/air-purifier.winix.5530.html) | 439 m³/h | 211 m³/h | 60.7 dBA |
-| [Winix C545](https://joyingbox.com/product/air-purifier.winix.c545.html) | 429 m³/h | 208 m³/h | 57.1 dBA |
+| [AllerAir AirMedic Pro 6 HD](https://joyingbox.com/product/air-purifier.allerair.airmedic-pro-6-hd.html) · [单品问答](review-air-purifier-allerair-airmedic-pro-6-hd.md) | 207 m³/h | 76 m³/h | 68.3 dBA |
+| [Austin Air HealthMate Junior](https://joyingbox.com/product/air-purifier.austin-air.healthmate-junior.html) · [单品问答](review-air-purifier-austin-air-healthmate-junior.md) | 67 m³/h | 25 m³/h | 52.2 dBA |
+| [Blueair Blue Signature Large](https://joyingbox.com/product/air-purifier.blueair.blue-signature-large.html) · [单品问答](review-air-purifier-blueair-blue-signature-large.md) | 729 m³/h | 361 m³/h | 54.9 dBA |
+| [Coway Airmega 400](https://joyingbox.com/product/air-purifier.coway.airmega-400.html) · [单品问答](review-air-purifier-coway-airmega-400.md) | 625 m³/h | 198 m³/h | 55.5 dBA |
+| [Dreo Air Purifier 338S](https://joyingbox.com/product/air-purifier.dreo.air-purifier-338s.html) · [单品问答](review-air-purifier-dreo-air-purifier-338s.md) | 196 m³/h | 106 m³/h | 56.0 dBA |
+| [Dyson HEPA Big+Quiet Formaldehyde BP06](https://joyingbox.com/product/air-purifier.dyson.hepa-big-plus-quiet-formaldehyde-bp06.html) · [单品问答](review-air-purifier-dyson-hepa-big-plus-quiet-formaldehyde-bp06.md) | 344 m³/h | 194 m³/h | 48.7 dBA |
+| [Dyson Purifier Big+Quiet Formaldehyde BP04](https://joyingbox.com/product/air-purifier.dyson.purifier-big-plus-quiet-formaldehyde-bp04-bp03.html) · [单品问答](review-air-purifier-dyson-purifier-big-plus-quiet-formaldehyde-bp04-bp03.md) | 353 m³/h | 333 m³/h | 45.8 dBA |
+| [Levoit Core 300](https://joyingbox.com/product/air-purifier.levoit.core-300.html) · [单品问答](review-air-purifier-levoit-core-300.md) | 252 m³/h | 142 m³/h | 55.0 dBA |
+| [Levoit Core 600S](https://joyingbox.com/product/air-purifier.levoit.core-600s.html) · [单品问答](review-air-purifier-levoit-core-600s.md) | 704 m³/h | 275 m³/h | 61.2 dBA |
+| [Levoit Vital 200S](https://joyingbox.com/product/air-purifier.levoit.vital-200s.html) · [单品问答](review-air-purifier-levoit-vital-200s.md) | 367 m³/h | 147 m³/h | 54.0 dBA |
+| [Mila Air 3](https://joyingbox.com/product/air-purifier.mila.air-3.html) · [单品问答](review-air-purifier-mila-air-3.md) | 282 m³/h | 135 m³/h | 60.5 dBA |
+| [Rabbit Air A3](https://joyingbox.com/product/air-purifier.rabbit-air.a3.html) · [单品问答](review-air-purifier-rabbit-air-a3.md) | 450 m³/h | 205 m³/h | 58.9 dBA |
+| [Shark BreatheClear Compact Pro HP062](https://joyingbox.com/product/air-purifier.shark.breatheclear-compact-pro-hp062.html) · [单品问答](review-air-purifier-shark-breatheclear-compact-pro-hp062.md) | 62 m³/h | 34 m³/h | 53.5 dBA |
+| [Winix 5530](https://joyingbox.com/product/air-purifier.winix.5530.html) · [单品问答](review-air-purifier-winix-5530.md) | 439 m³/h | 211 m³/h | 60.7 dBA |
+| [Winix C545](https://joyingbox.com/product/air-purifier.winix.c545.html) · [单品问答](review-air-purifier-winix-c545.md) | 429 m³/h | 208 m³/h | 57.1 dBA |
 
 ## 20 平方米的卧室怎么换算？
 

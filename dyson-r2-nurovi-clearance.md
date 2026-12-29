@@ -12,7 +12,7 @@
 
 | 型号与评测 | 最低通行净高 | 最高越障记录 | 最短续航 |
 | --- | ---: | ---: | ---: |
-| [Dyson R2 Nurovi Wash+Dry](https://joyingbox.com/product/robot-vacuum.dyson.r2-nurovi-wash-plus-dry.html) | 10.0 cm | 3.8 cm | 61 分钟 |
+| [Dyson R2 Nurovi Wash+Dry](https://joyingbox.com/product/robot-vacuum.dyson.r2-nurovi-wash-plus-dry.html) · [单品问答](review-robot-vacuum-dyson-r2-nurovi-wash-plus-dry.md) | 10.0 cm | 3.8 cm | 61 分钟 |
 
 ## 养宠物主要看哪一项？
 

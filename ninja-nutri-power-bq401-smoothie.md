@@ -12,7 +12,7 @@
 
 | 型号与评测 | 主杯容量 | 最高转速噪声 | 功率 |
 | --- | ---: | ---: | ---: |
-| [Ninja Nutri Power BQ401](https://joyingbox.com/product/blender.ninja.nutri-power-bq401.html) | 710 ml | 90.3 dB | 1,000 W |
+| [Ninja Nutri Power BQ401](https://joyingbox.com/product/blender.ninja.nutri-power-bq401.html) · [单品问答](review-blender-ninja-nutri-power-bq401.md) | 710 ml | 90.3 dB | 1,000 W |
 
 ## 早晨使用会不会太吵？
 

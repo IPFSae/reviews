@@ -12,19 +12,19 @@
 
 | 型号与评测 | 连续播放 | 充电时间 | 重量 |
 | --- | ---: | ---: | ---: |
-| [Anker Soundcore Life Q30 Wireless](https://joyingbox.com/product/headphones.anker.soundcore-life-q30-wireless.html) | 44.3 小时 | 1.7 小时 | 约 263 g |
-| [Anker Soundcore Space 2](https://joyingbox.com/product/headphones.anker.soundcore-space-2.html) | 42 小时 | 1.75 小时 | 约 263 g |
-| [Anker soundcore Space 2 Pro](https://joyingbox.com/product/headphones.anker.soundcore-space-2-pro.html) | 30 小时 | 1.75 小时 | 约 263 g |
-| [Anker Soundcore Space One Pro](https://joyingbox.com/product/headphones.anker.soundcore-space-one-pro-over-ear.html) | 36.1 小时 | 1.5 小时 | 约 286 g |
-| [Audeze Maxwell 2](https://joyingbox.com/product/headphones.audeze.maxwell-2.html) | 76.9 小时 | 1.8 小时 | 约 581 g |
-| [Bose QuietComfort Headphones (2nd Gen)](https://joyingbox.com/product/headphones.bose.quietcomfort-headphones-2nd-gen.html) | 26.8 小时 | 2.25 小时 | 约 240 g |
-| [Bose QuietComfort Ultra Headphones Wireless](https://joyingbox.com/product/headphones.bose.quietcomfort-ultra-headphones-wireless.html) | 29 小时 | 2.3 小时 | 约 254 g |
-| [Sony INZONE H9 II](https://joyingbox.com/product/headphones.sony.inzone-h9-ii.html) | 30 小时 | 2 小时 | 约 254 g |
-| [Sony WF-1000XM6](https://joyingbox.com/product/headphones.sony.wf-1000xm6.html) | 8.6 小时 | 1 小时 | 约 14 g |
-| [Sony WH-1000XM4 Wireless](https://joyingbox.com/product/headphones.sony.wh-1000xm4-wireless.html) | 37.7 小时 | 2.3 小时 | 约 272 g |
-| [Sony WH-1000XM4C](https://joyingbox.com/product/headphones.sony.wh-1000xm4c.html) | 33 小时 | 1.6 小时 | 约 254 g |
-| [Sony WH-1000XM5 Wireless](https://joyingbox.com/product/headphones.sony.wh-1000xm5-wireless.html) | 27 小时 | 1.3 小时 | 约 249 g |
-| [Sony WH-1000XM6](https://joyingbox.com/product/headphones.sony.wh-1000xm6.html) | 31.75 小时 | 1.75 小时 | 约 254 g |
+| [Anker Soundcore Life Q30 Wireless](https://joyingbox.com/product/headphones.anker.soundcore-life-q30-wireless.html) · [单品问答](review-headphones-anker-soundcore-life-q30-wireless.md) | 44.3 小时 | 1.7 小时 | 约 263 g |
+| [Anker Soundcore Space 2](https://joyingbox.com/product/headphones.anker.soundcore-space-2.html) · [单品问答](review-headphones-anker-soundcore-space-2.md) | 42 小时 | 1.75 小时 | 约 263 g |
+| [Anker soundcore Space 2 Pro](https://joyingbox.com/product/headphones.anker.soundcore-space-2-pro.html) · [单品问答](review-headphones-anker-soundcore-space-2-pro.md) | 30 小时 | 1.75 小时 | 约 263 g |
+| [Anker Soundcore Space One Pro](https://joyingbox.com/product/headphones.anker.soundcore-space-one-pro-over-ear.html) · [单品问答](review-headphones-anker-soundcore-space-one-pro-over-ear.md) | 36.1 小时 | 1.5 小时 | 约 286 g |
+| [Audeze Maxwell 2](https://joyingbox.com/product/headphones.audeze.maxwell-2.html) · [单品问答](review-headphones-audeze-maxwell-2.md) | 76.9 小时 | 1.8 小时 | 约 581 g |
+| [Bose QuietComfort Headphones (2nd Gen)](https://joyingbox.com/product/headphones.bose.quietcomfort-headphones-2nd-gen.html) · [单品问答](review-headphones-bose-quietcomfort-headphones-2nd-gen.md) | 26.8 小时 | 2.25 小时 | 约 240 g |
+| [Bose QuietComfort Ultra Headphones Wireless](https://joyingbox.com/product/headphones.bose.quietcomfort-ultra-headphones-wireless.html) · [单品问答](review-headphones-bose-quietcomfort-ultra-headphones-wireless.md) | 29 小时 | 2.3 小时 | 约 254 g |
+| [Sony INZONE H9 II](https://joyingbox.com/product/headphones.sony.inzone-h9-ii.html) · [单品问答](review-headphones-sony-inzone-h9-ii.md) | 30 小时 | 2 小时 | 约 254 g |
+| [Sony WF-1000XM6](https://joyingbox.com/product/headphones.sony.wf-1000xm6.html) · [单品问答](review-headphones-sony-wf-1000xm6.md) | 8.6 小时 | 1 小时 | 约 14 g |
+| [Sony WH-1000XM4 Wireless](https://joyingbox.com/product/headphones.sony.wh-1000xm4-wireless.html) · [单品问答](review-headphones-sony-wh-1000xm4-wireless.md) | 37.7 小时 | 2.3 小时 | 约 272 g |
+| [Sony WH-1000XM4C](https://joyingbox.com/product/headphones.sony.wh-1000xm4c.html) · [单品问答](review-headphones-sony-wh-1000xm4c.md) | 33 小时 | 1.6 小时 | 约 254 g |
+| [Sony WH-1000XM5 Wireless](https://joyingbox.com/product/headphones.sony.wh-1000xm5-wireless.html) · [单品问答](review-headphones-sony-wh-1000xm5-wireless.md) | 27 小时 | 1.3 小时 | 约 249 g |
+| [Sony WH-1000XM6](https://joyingbox.com/product/headphones.sony.wh-1000xm6.html) · [单品问答](review-headphones-sony-wh-1000xm6.md) | 31.75 小时 | 1.75 小时 | 约 254 g |
 
 ## WH-1000XM4、XM5、XM6，哪款一次听得更久？
 

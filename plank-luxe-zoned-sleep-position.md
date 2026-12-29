@@ -12,7 +12,7 @@
 
 | 型号与评测 | 厚度 | 支撑评分 | 释压评分 |
 | --- | ---: | ---: | ---: |
-| [Plank Luxe Zoned](https://joyingbox.com/product/mattress.plank.luxe-zoned.html) | 33.4 cm | 8.1 | 6.6 |
+| [Plank Luxe Zoned](https://joyingbox.com/product/mattress.plank.luxe-zoned.html) · [单品问答](review-mattress-plank-luxe-zoned.md) | 33.4 cm | 8.1 | 6.6 |
 
 ## 厚度超过 33 厘米，表面就一定软吗？
 

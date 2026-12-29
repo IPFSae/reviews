@@ -12,7 +12,7 @@
 
 | 型号与评测 | 触发压力 | 预行程 | 触底行程 |
 | --- | ---: | ---: | ---: |
-| [Kailh Choc V1 Purpz](https://joyingbox.com/product/keyboard-switch.kailh.choc-v1-purpz.html) | 24 gf | 1.6 mm | 2.7 mm |
+| [Kailh Choc V1 Purpz](https://joyingbox.com/product/keyboard-switch.kailh.choc-v1-purpz.html) · [单品问答](review-keyboard-switch-kailh-choc-v1-purpz.md) | 24 gf | 1.6 mm | 2.7 mm |
 
 ## 线性轴一定安静吗？
 

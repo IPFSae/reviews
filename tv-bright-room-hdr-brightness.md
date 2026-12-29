@@ -12,28 +12,28 @@
 
 | 型号与评测 | SDR 真实场景峰值 | HDR 10% 窗口峰值 | 原生刷新率 |
 | --- | ---: | ---: | ---: |
-| [Hisense M7QG](https://joyingbox.com/product/tv.hisense.m7qg.html) | 388 cd/m² | 622 cd/m² | 60 Hz |
-| [Hisense U6SF](https://joyingbox.com/product/tv.hisense.u6sf.html) | 475 cd/m² | 741 cd/m² | 144 Hz |
-| [Hisense U6SF Pro](https://joyingbox.com/product/tv.hisense.u6sf-pro.html) | 634 cd/m² | 1,212 cd/m² | 144 Hz |
-| [LG B6 OLED 2026](https://joyingbox.com/product/tv.lg.b6-oled-2026.html) | 317 cd/m² | 814 cd/m² | 120 Hz |
-| [LG G5 OLED](https://joyingbox.com/product/tv.lg.g5-oled.html) | 796 cd/m² | 2,446 cd/m² | 165 Hz |
-| [LG QNED84B](https://joyingbox.com/product/tv.lg.qned84b.html) | 326 cd/m² | 396 cd/m² | 144 Hz |
-| [onn. S4V1](https://joyingbox.com/product/tv.onn.s4v1.html) | 230 cd/m² | 269 cd/m² | 60 Hz |
-| [Panasonic S65C](https://joyingbox.com/product/tv.panasonic.s65c.html) | 170 cd/m² | 181 cd/m² | 60 Hz |
-| [Roku Pro Series OLED](https://joyingbox.com/product/tv.roku.pro-series-oled.html) | 191 cd/m² | 563 cd/m² | 120 Hz |
-| [Samsung 77S90H OLED](https://joyingbox.com/product/tv.samsung.77s90h-oled.html) | 619 cd/m² | 1,509 cd/m² | 165 Hz |
-| [Samsung M70H](https://joyingbox.com/product/tv.samsung.m70h.html) | 275 cd/m² | 306 cd/m² | 60 Hz |
-| [Samsung S95F OLED](https://joyingbox.com/product/tv.samsung.s95f-oled.html) | 710 cd/m² | 2,124 cd/m² | 165 Hz |
-| [Samsung U8000H](https://joyingbox.com/product/tv.samsung.u8000h.html) | 240 cd/m² | 274 cd/m² | 60 Hz |
-| [Sony BRAVIA 9 II](https://joyingbox.com/product/tv.sony.bravia-9-ii.html) | 1,072 cd/m² | 4,419 cd/m² | 120 Hz |
-| [TCL M8LF](https://joyingbox.com/product/tv.tcl.m8lf.html) | 370 cd/m² | 417 cd/m² | 144 Hz |
-| [TCL QM6K](https://joyingbox.com/product/tv.tcl.qm6k.html) | 429 cd/m² | 698 cd/m² | 144 Hz |
-| [TCL QM7L](https://joyingbox.com/product/tv.tcl.qm7l.html) | 800 cd/m² | 1,495 cd/m² | 144 Hz |
-| [TCL QM7L Pro](https://joyingbox.com/product/tv.tcl.qm7l-pro.html) | 828 cd/m² | 2,287 cd/m² | 144 Hz |
-| [TCL QM8L](https://joyingbox.com/product/tv.tcl.qm8l.html) | 965 cd/m² | 4,124 cd/m² | 144 Hz |
-| [TCL RM9L](https://joyingbox.com/product/tv.tcl.rm9l.html) | 1,001 cd/m² | 3,522 cd/m² | 144 Hz |
-| [TCL X11L](https://joyingbox.com/product/tv.tcl.x11l.html) | 1,612 cd/m² | 4,524 cd/m² | 144 Hz |
-| [Vizio Mini LED Quantum 4K](https://joyingbox.com/product/tv.vizio.mini-led-quantum-4k.html) | 425 cd/m² | 754 cd/m² | 60 Hz |
+| [Hisense M7QG](https://joyingbox.com/product/tv.hisense.m7qg.html) · [单品问答](review-tv-hisense-m7qg.md) | 388 cd/m² | 622 cd/m² | 60 Hz |
+| [Hisense U6SF](https://joyingbox.com/product/tv.hisense.u6sf.html) · [单品问答](review-tv-hisense-u6sf.md) | 475 cd/m² | 741 cd/m² | 144 Hz |
+| [Hisense U6SF Pro](https://joyingbox.com/product/tv.hisense.u6sf-pro.html) · [单品问答](review-tv-hisense-u6sf-pro.md) | 634 cd/m² | 1,212 cd/m² | 144 Hz |
+| [LG B6 OLED 2026](https://joyingbox.com/product/tv.lg.b6-oled-2026.html) · [单品问答](review-tv-lg-b6-oled-2026.md) | 317 cd/m² | 814 cd/m² | 120 Hz |
+| [LG G5 OLED](https://joyingbox.com/product/tv.lg.g5-oled.html) · [单品问答](review-tv-lg-g5-oled.md) | 796 cd/m² | 2,446 cd/m² | 165 Hz |
+| [LG QNED84B](https://joyingbox.com/product/tv.lg.qned84b.html) · [单品问答](review-tv-lg-qned84b.md) | 326 cd/m² | 396 cd/m² | 144 Hz |
+| [onn. S4V1](https://joyingbox.com/product/tv.onn.s4v1.html) · [单品问答](review-tv-onn-s4v1.md) | 230 cd/m² | 269 cd/m² | 60 Hz |
+| [Panasonic S65C](https://joyingbox.com/product/tv.panasonic.s65c.html) · [单品问答](review-tv-panasonic-s65c.md) | 170 cd/m² | 181 cd/m² | 60 Hz |
+| [Roku Pro Series OLED](https://joyingbox.com/product/tv.roku.pro-series-oled.html) · [单品问答](review-tv-roku-pro-series-oled.md) | 191 cd/m² | 563 cd/m² | 120 Hz |
+| [Samsung 77S90H OLED](https://joyingbox.com/product/tv.samsung.77s90h-oled.html) · [单品问答](review-tv-samsung-77s90h-oled.md) | 619 cd/m² | 1,509 cd/m² | 165 Hz |
+| [Samsung M70H](https://joyingbox.com/product/tv.samsung.m70h.html) · [单品问答](review-tv-samsung-m70h.md) | 275 cd/m² | 306 cd/m² | 60 Hz |
+| [Samsung S95F OLED](https://joyingbox.com/product/tv.samsung.s95f-oled.html) · [单品问答](review-tv-samsung-s95f-oled.md) | 710 cd/m² | 2,124 cd/m² | 165 Hz |
+| [Samsung U8000H](https://joyingbox.com/product/tv.samsung.u8000h.html) · [单品问答](review-tv-samsung-u8000h.md) | 240 cd/m² | 274 cd/m² | 60 Hz |
+| [Sony BRAVIA 9 II](https://joyingbox.com/product/tv.sony.bravia-9-ii.html) · [单品问答](review-tv-sony-bravia-9-ii.md) | 1,072 cd/m² | 4,419 cd/m² | 120 Hz |
+| [TCL M8LF](https://joyingbox.com/product/tv.tcl.m8lf.html) · [单品问答](review-tv-tcl-m8lf.md) | 370 cd/m² | 417 cd/m² | 144 Hz |
+| [TCL QM6K](https://joyingbox.com/product/tv.tcl.qm6k.html) · [单品问答](review-tv-tcl-qm6k.md) | 429 cd/m² | 698 cd/m² | 144 Hz |
+| [TCL QM7L](https://joyingbox.com/product/tv.tcl.qm7l.html) · [单品问答](review-tv-tcl-qm7l.md) | 800 cd/m² | 1,495 cd/m² | 144 Hz |
+| [TCL QM7L Pro](https://joyingbox.com/product/tv.tcl.qm7l-pro.html) · [单品问答](review-tv-tcl-qm7l-pro.md) | 828 cd/m² | 2,287 cd/m² | 144 Hz |
+| [TCL QM8L](https://joyingbox.com/product/tv.tcl.qm8l.html) · [单品问答](review-tv-tcl-qm8l.md) | 965 cd/m² | 4,124 cd/m² | 144 Hz |
+| [TCL RM9L](https://joyingbox.com/product/tv.tcl.rm9l.html) · [单品问答](review-tv-tcl-rm9l.md) | 1,001 cd/m² | 3,522 cd/m² | 144 Hz |
+| [TCL X11L](https://joyingbox.com/product/tv.tcl.x11l.html) · [单品问答](review-tv-tcl-x11l.md) | 1,612 cd/m² | 4,524 cd/m² | 144 Hz |
+| [Vizio Mini LED Quantum 4K](https://joyingbox.com/product/tv.vizio.mini-led-quantum-4k.html) · [单品问答](review-tv-vizio-mini-led-quantum-4k.md) | 425 cd/m² | 754 cd/m² | 60 Hz |
 
 ## 为什么小窗口很亮，雪景却没那么亮？
 

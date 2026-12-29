@@ -12,7 +12,7 @@
 
 | 型号与评测 | 手持重量 | 最短续航 | 最长续航 |
 | --- | ---: | ---: | ---: |
-| [SEBO Balance A1](https://joyingbox.com/product/vacuum.sebo.balance-a1.html) | 1.45 kg | 13 分钟 | 50 分钟 |
+| [SEBO Balance A1](https://joyingbox.com/product/vacuum.sebo.balance-a1.html) · [单品问答](review-vacuum-sebo-balance-a1.md) | 1.45 kg | 13 分钟 | 50 分钟 |
 
 ## 清楼梯和清车内，哪项更占优势？
 

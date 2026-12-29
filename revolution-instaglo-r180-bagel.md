@@ -12,7 +12,7 @@
 
 | 型号与评测 | 单次容量 | 烤至金黄 | 实测功率 |
 | --- | ---: | ---: | ---: |
-| [Revolution InstaGLO R180](https://joyingbox.com/product/toaster.revolution.instaglo-r180.html) | 2 片 | 113 秒 | 1,400 W |
+| [Revolution InstaGLO R180](https://joyingbox.com/product/toaster.revolution.instaglo-r180.html) · [单品问答](review-toaster-revolution-instaglo-r180.md) | 2 片 | 113 秒 | 1,400 W |
 
 ## 更常吃贝果，值得考虑它吗？
 

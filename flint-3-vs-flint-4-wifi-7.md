@@ -31,8 +31,8 @@
 
 ## 去哪里看完整测试条件？
 
-- [Flint 3 详细评测与覆盖测试](https://joyingbox.com/product/router.gl-inet.flint-3-gl-be9300.html)
-- [Flint 4 详细评测与网络端口规格](https://joyingbox.com/product/router.gl-inet.flint-4-gl-be14000.html)
+- [Flint 3 详细评测与覆盖测试](https://joyingbox.com/product/router.gl-inet.flint-3-gl-be9300.html) · [单品问答](review-router-gl-inet-flint-3-gl-be9300.md)
+- [Flint 4 详细评测与网络端口规格](https://joyingbox.com/product/router.gl-inet.flint-4-gl-be14000.html) · [单品问答](review-router-gl-inet-flint-4-gl-be14000.md)
 
 数据取自乐选派整理的 RTINGS 路由器 v0.10 测试。文件传输时间为本文按实测速率换算的估计值。
 
