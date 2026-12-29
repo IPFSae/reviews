@@ -35,3 +35,7 @@
 - [Flint 4 详细评测与网络端口规格](https://joyingbox.com/product/router.gl-inet.flint-4-gl-be14000.html)
 
 数据取自乐选派整理的 RTINGS 路由器 v0.10 测试。文件传输时间为本文按实测速率换算的估计值。
+
+---
+
+[返回问答目录](README.md) · 延伸阅读 [笔记本电脑能撑完一天吗？MacBook Air、轻薄本和游戏本续航对比](laptop-battery-life-weight.md)
