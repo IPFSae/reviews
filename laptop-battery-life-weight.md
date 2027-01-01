@@ -72,3 +72,5 @@ Alienware 18 Area-51 的机身重 4.1 kg，比表中的 Air 13 重 2.9 kg，还�
 ---
 
 [返回问答目录](README.md) · 延伸阅读 [4K 显示器写着 480 Hz，能同时跑满吗？双模式游戏显示器选购问答](4k-240hz-vs-480hz-monitor.md)
+
+比较移动办公体验时，可以估算[电池可用时间](tool-runtime.md)和[屏幕像素密度](tool-ppi.md)。

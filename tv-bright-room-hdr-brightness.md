@@ -48,3 +48,5 @@
 ---
 
 [返回问答目录](README.md) · 延伸阅读 [极米 MoGo 4 和 Laser 版差在哪？露营看完一部电影够电吗？](xgimi-mogo-4-laser-portable-projectors.md)
+
+选定电视摆放位置后，可继续查看[沙发距离与尺寸对照](tool-viewing.md)和[灰阶与高光检查](tool-gradient.md)。

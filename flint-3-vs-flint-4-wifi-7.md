@@ -39,3 +39,5 @@
 ---
 
 [返回问答目录](README.md) · 延伸阅读 [笔记本电脑能撑完一天吗？MacBook Air、轻薄本和游戏本续航对比](laptop-battery-life-weight.md)
+
+安装路由器时用得上的两份指南包括[RJ45 网线接线](tool-rj45.md)和[局域网子网划分](tool-subnet.md)。

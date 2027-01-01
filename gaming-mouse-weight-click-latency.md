@@ -34,3 +34,5 @@ Viper V3 Pro 的接收器成绩为 1.4 ms，有线为 1.7 ms。这个例子足�
 ---
 
 [返回问答目录](README.md) · 延伸阅读 [游戏键盘触发压力接近，为什么按起来不同？雷蛇、罗技和 Keychron 实测](gaming-keyboard-actuation-travel.md)
+
+想复测手里的鼠标？从[鼠标回报率](tool-poll.md)和[点击到浏览器下一帧的等待时间](tool-latency.md)。

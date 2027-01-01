@@ -57,3 +57,5 @@
 ---
 
 [返回问答目录](README.md) · 延伸阅读 [游戏鼠标越轻越快吗？从 G502 到 Superlight，看重量和点击延迟](gaming-mouse-weight-click-latency.md)
+
+拿到显示器后，可以依次核对[刷新率与帧间隔](tool-refresh.md)和[系统缩放后的工作区](tool-scale.md)。

@@ -39,3 +39,5 @@
 ---
 
 [返回问答目录](README.md) · 延伸阅读 [Echo Dot、Marshall 和 JBL 音箱怎么选？想带出门先看重量](echo-dot-vs-portable-speakers.md)
+
+收到耳机后可以试试[左右声道定位](tool-stereo.md)和[通话麦克风回听](tool-mic.md)。

@@ -93,3 +93,5 @@
 ---
 
 [返回问答目录](README.md) · 延伸阅读 [空气净化器开低噪音档还管用吗？卧室选购要看哪组 CADR？](air-purifier-quiet-mode-cadr.md)
+
+比较跑鞋前，先核对[脚长对应的鞋码](tool-shoe.md)和[脚宽与鞋楦](tool-foot.md)。

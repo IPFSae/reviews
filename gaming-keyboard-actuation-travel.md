@@ -29,3 +29,5 @@
 ---
 
 [返回问答目录](README.md) · 延伸阅读 [Kailh Choc V1 Purpz 有多轻？24 gf 触发压力和 1.6 mm 预行程怎么理解？](kailh-choc-v1-purpz-actuation.md)
+
+检查常用的游戏操作，可以试试[键盘组合键检测](tool-keyboard.md)和[视觉反应时间测试](tool-reaction.md)。

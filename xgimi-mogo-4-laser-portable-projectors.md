@@ -30,3 +30,5 @@ Horizon S Max 测得 1,524 流明，明显高于两款 MoGo 4，重量也达到 
 ---
 
 [返回问答目录](README.md) · 延伸阅读 [电视对白听不清，换多声道回音壁有用吗？从 Sonos Arc Ultra 谈起](soundbar-dialogue-center-channel.md)
+
+量好房间再来比较[投射距离和幕布尺寸](tool-projector.md)和[同距离下的电视画面](tool-viewing.md)。
